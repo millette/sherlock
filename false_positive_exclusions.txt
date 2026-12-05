@@ -3,14 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BoardGameGeek
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerRank
 Hashnode
 Hubski
 Instapaper
@@ -18,7 +17,6 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -27,7 +25,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
