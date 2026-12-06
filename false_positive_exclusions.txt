@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
 Chatujme.cz
 Codolio
 DeviantArt
@@ -14,6 +13,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -26,7 +26,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
+Tenor
 TryHackMe
 Velomania
 Vero
@@ -35,7 +35,6 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
