@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -17,6 +18,7 @@ Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -26,7 +28,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Tenor
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -35,6 +37,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
