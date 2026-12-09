@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BoardGameGeek
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -18,15 +18,16 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
 ReverbNation
+RocketTube
 Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -34,9 +35,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
