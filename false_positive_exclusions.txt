@@ -14,6 +14,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
 Minecraft
 ObservableHQ
 Odysee
@@ -43,4 +44,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
