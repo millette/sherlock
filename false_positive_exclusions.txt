@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -32,7 +31,6 @@ Spotify
 Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -46,4 +44,5 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
 xHamster
