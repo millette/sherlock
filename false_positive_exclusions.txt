@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -16,6 +15,7 @@ Hubski
 Instapaper
 Kongregate
 Linktree
+LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -44,4 +44,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
