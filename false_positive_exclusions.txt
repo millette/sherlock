@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -15,7 +16,6 @@ Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -44,5 +44,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
